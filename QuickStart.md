@@ -1,16 +1,14 @@
-#summary A Quick Start Guide to GDataCopier.
-
-=== v2.x Usage Examples ===
+## v2.x Usage Examples
 
 Here's a quick overview of how you would typically use GDataCopier utilities. The [http://code.google.com/p/gdatacopier/wiki wiki] has a detailed manual page for each utility.
 
-==== gcp ====
+### gcp
 
 Export all documents for username@gmail that have changed since the last sync, and overwrite them if they already exists on the local system
 
-{{{
+```
 ./gcp.py -o -u username@gmail.com:/sheets /tmp
-}}}
+```
 
 Export all documents where title matches Over for username@gmail.com as PDF
 
